@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerCompass Sign Up</title>
+    <link rel="stylesheet" href="018_Amna.css">
+</head>
+<body>
+    <main class="signup-card">
+        <header class="form-heading">
+            <a class="heading">CareerCompass</a>
+            <h1>Create your account</h1>
+            <p>Sign up to start exploring career paths that match your interests.</p>
+        </header>
+
+        <form id="signupForm" action="#" method="post" novalidate> <!-- Added novalidate attribute to prevent default HTML5 validation for custom validation handling -->
+            <div class="form-field">
+                <label for="fullName">Full name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g., Ayesha Khan" autocomplete="name" required>
+            </div>
+
+            <div class="form-field">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+
+            <div class="form-field">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g., 03001234567" autocomplete="tel" required>
+            </div>
+
+            <div class="form-field">
+                <label for="password">Enter password</label>
+                <input type="password" id="password" name="password" placeholder="Create password" required>
+            </div>
+
+            <div class="form-field">
+                <label for="education">Current education level</label>
+                <select id="education" name="education" required>
+                    <option value="">Choose your education level</option>
+                    <option value="matric">Matric</option>
+                    <option value="intermediate">Intermediate / A Levels</option>
+                    <option value="undergraduate">Undergraduate student</option>
+                    <option value="graduate">Graduate</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <fieldset class="form-field location-options">
+                <legend>Where would you prefer to study?</legend>
+                <label><input type="radio" name="location" value="pakistan" required> Pakistan</label>
+                <label><input type="radio" name="location" value="abroad"> Abroad</label>
+                <label><input type="radio" name="location" value="either"> Either</label>
+            </fieldset>
+
+            <fieldset class="form-field interest-options">
+                <legend>Which areas interest you? <span>(optional)</span></legend>
+                <label><input type="checkbox" name="interests" value="technology"> Technology</label>
+                <label><input type="checkbox" name="interests" value="health"> Health and medicine</label>
+                <label><input type="checkbox" name="interests" value="business"> Business</label>
+                <label><input type="checkbox" name="interests" value="creative"> Creative fields</label>
+            </fieldset>
+
+            <button type="submit" class="submit-button">Create account</button>
+        </form>
+    </main>
+
+    <script src="018_Amna.js"></script>
+</body>
+</html>

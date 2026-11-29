@@ -1,0 +1,140 @@
+:root {
+    --navy: #171d3d;
+    --violet: #635bff;
+    --lavender: #a78bfa;
+    --cloud-white: #f8fafc;
+    --notchecked: #64748b;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--cloud-white);
+    color: var(--navy);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.signup-card {
+    width: min(100%, 620px);
+    padding: 1.5rem;
+    background: var(--cloud-white);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--lavender);
+}
+
+.form-heading {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.heading {
+    color: var(--violet);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.form-heading h1 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1.8rem;
+}
+
+
+/*heading k neechy waly para aur interest-options k span k color ko mute krny k leye */
+.form-heading p,
+.interest-options legend span {
+    color: var(--notchecked);
+}
+
+.form-heading p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.form-field {
+    min-width: 0;
+    margin: 0 0 1.25rem; /* top, right, left, bottom */
+    padding: 0;
+    border: 0;
+
+}
+
+.form-field > label,
+.form-field legend {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-field > input,
+.form-field > select {
+    width: 100%;
+    min-height: 46px;
+    padding: 1.7rem 0.8rem;
+    border: 2px solid #cfd2e5;
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--navy);
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.form-field > input:focus,
+.form-field > select:focus {
+    border: 2px solid var(--lavender);
+    outline: none;
+}
+
+.location-options label,
+.interest-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0.35rem 1rem 0.35rem 0;
+}
+
+.submit-button{
+background: var(--lavender);
+    display: block;
+    margin-left:auto;
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.8rem 1.5rem; /* top-bottom, left-right */
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: var(--violet);
+}
+
+
+/* ================================================================================================================================= */
+
+.error-message {
+    display: block;
+    min-height: 1.2em;
+    margin-top: 0.3rem;
+    color: red;
+    font-size: 0.85rem;
+}
+
+.form-field > input.invalid,
+.form-field > select.invalid {
+    border: 2px solid red !important;
+}
+
+.form-field .invalid-group {
+    color: red;
+}
