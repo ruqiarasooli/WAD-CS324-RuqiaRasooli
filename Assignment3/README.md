@@ -28,7 +28,7 @@ Assignment3/
 | --- | --- | --- | --- | --- |
 | 04072413031 | Benazir          | Member | https://... | https://github.com/... |
 | 04072413xyz | Amna Abaid Ullah | Member | https://... | https://github.com/... |
-| 04072413055 | Ruqia Rasooli    | Member | https://... | https://github.com/... |
+| 04072413055 | Ruqia Rasooli    | Member | https://wad-cs324-ruqiarasooli-assignment3.vercel.app           | https://ruqiarasooli.github.io/WAD-CS324-RuqiaRasooli/|
 
 # Contributions
 
