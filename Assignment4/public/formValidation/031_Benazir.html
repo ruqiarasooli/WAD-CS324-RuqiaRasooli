@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | CareerCompass</title>
+    <link rel="stylesheet" href="031_Benazir.css">
+    <script src="031_Benazir.js"></script>
+</head>
+<body>
+    <form id="form031">
+        
+        <div class="form-group">
+            <label for="role">Who are you?</label>
+             <select id="role" name="role">
+              <option value="">Roles</option>
+              <option value="student">Student</option>
+              <option value="teacher">Teacher</option>
+              <option value="parent">Parent</option>  
+             </select>
+              <span class="error-msg" id="role-error"></span>
+        </div>
+        
+        <div class="form-group">
+            <label for="username">Name</label>
+            <input type="text" id="username" name="username">
+            <span class="error-msg" id="username-error"></span>
+        </div>
+          
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email">
+            <span class="error-msg" id="email-error"></span>
+        </div>
+         
+        <div class="form-group">
+            <label for="rating">Rating</label>
+            <input type="number" id="rating" name="rating">
+            <span class="error-msg" id="rating-error"></span>
+        </div>
+         
+
+        <div class="form-group">
+            <label for="comment">Comments</label>
+            <textarea placeholder="enter comments" id="comment" name="comment" rows="4"></textarea>
+            <span class="error-msg" id="comment-error"></span>
+        </div>
+         
+         
+        <div class="form-group">
+            <p>Was the website easy to use?</p>
+
+            <input type="radio" id="usability-yes" name="usability" value="yes">
+            <label for="usability-yes" class="radio-label">Yes</label>
+
+            <input type="radio" id="usability-no" name="usability" value="no">
+            <label for="usability-no" class="radio-label">No</label>
+
+            <span class="error-msg" id="usability-error"></span> 
+         
+        </div>
+
+        <button type="submit">Send Feedback</button>
+        </form>
+        
+</body>
+</html>

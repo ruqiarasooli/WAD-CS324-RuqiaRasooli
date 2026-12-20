@@ -1,0 +1,82 @@
+:root{
+    --navy:#171D3D;
+    --voilet:#635BFF;
+    --lavender:#A78BFA;
+    --cloud:#F8FAFC;
+    --red:#FF0000;
+    --white:#FFFFFF;
+    --gray:#808080;
+    --green:#16A34A;
+    --font-main: sans-serif;
+
+}
+
+body{
+   font-family: var(--font-main);
+   background-color:var(--cloud);
+   color: var(--navy);
+}
+
+#form031{
+    background-color:var(--white);
+    border-radius:12px;
+    max-width:500px;
+    margin:2rem auto;
+    padding:1.8rem;
+    box-shadow:2px 2px 8px var(--gray); 
+}
+
+label {
+    display:block;
+    margin-bottom:0.2rem;
+    font-weight:bold;
+}
+
+.form-group{
+    margin-bottom:1.3rem;
+}
+
+.radio-label{
+    display: inline-block;
+    font-weight:normal;
+}
+
+input[type="text"],input[type="number"],select,textarea {
+    width:100%;
+    padding:0.6rem;
+    font-family: var(--font-main);
+    border:2px solid var(--lavender);
+    border-radius:8px;
+    box-sizing:border-box;
+}
+
+input[type="text"]:focus,input[type="number"]:focus,select:focus,textarea:focus {
+    border-color:var(--voilet);
+}
+
+input.error, select.error, textarea.error { 
+    border-color:var(--red);
+}
+
+input.valid, select.valid, textarea.valid {
+    border-color:var(--green);
+}
+
+.error-msg{
+    display:block;
+    font-size: 0.8rem;
+    margin-top:0.3rem;
+    color:var(--red);
+}
+
+button{
+    color:white;
+    background-color:var(--voilet);
+    padding:0.8rem 2rem;
+    border:none;
+    border-radius:8px;
+}
+
+button:hover {
+    background-color:var(--navy);
+}

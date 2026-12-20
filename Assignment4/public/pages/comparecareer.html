@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Career | CareerCompass </title>
+    <link rel="stylesheet" href="comparecareer.css">
+   <base href="../">
+</head>
+<body>
+
+   <header>
+    <div id="navbar-container"></div>
+   </header>
+
+<main>
+        <section class="intro">
+            <h1>Compare Career</h1>
+            <p>
+                Not sure which path to follow? Compare career paths side by side to understand their responsibilities, required
+                skills and future opportunities, then decide which ones interest you most.
+            </p>
+        </section>
+
+        <section class="comparison">
+            <h2>Career Comparison</h2>
+
+            <div class="compare-tool">
+                <p class="picker-title" id="picker-title">Type careers to compare (2 to 4)</p>
+
+                <div class="career-input">
+                    <input type="text" id="career-name" placeholder="e.g. Doctor, Pilot, Graphic Designer">
+                    <button type="button" id="add-btn">Add</button>
+                </div>
+
+                <div id="chips"></div>
+
+                <button type="button" id="compare-btn">Compare</button>
+
+                <p class="empty-msg">Add at least two careers to see comparison</p>
+
+                <div class="table-wrapper">
+                    <table>
+                        <caption>Comparison of the careers you selected</caption>
+                        <thead>
+                            <tr>
+                                <th>What to compare</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="guidance">
+            <h2>Which Career Might Suit You?</h2>
+            <p> Use these questions to think about your own interests and strength.</p>
+            <div class="cards" id="cards"></div>
+        </section>
+
+        <section class="actions">
+            <a class="btn btn-primary" href="pages/explorecareer.html">Explore More Careers</a>
+        </section>
+
+    </main>
+
+    <div id="footer-container"></div>
+
+<script src="index.js"></script>
+<script src="pages/comparecareer.js"></script>
+</body>
+</html>

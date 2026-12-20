@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Workshop Registration</title>
+    <link rel="stylesheet" href="055-RuqiaRasooli.css">
+</head>
+<body>
+    <div class="formheading">
+    <h1>Career Workshop Registration</h1>
+    <p>Register for a Workshop and explore your career interests.</p>
+    </div>
+    <form action="" class="reg-form" novalidate>
+
+<label for="fullname">Full Name: </label>
+<small id="nameError"></small>
+<input type="text" id="fullname" name="fullname" required>
+
+
+
+
+
+<label for="emailaddress">Email Address: </label>
+<small id="emailError"></small>
+<input type="email" id="emailaddress" name="email" required>
+
+
+
+
+
+<label for="age">Age: </label>
+<small id="ageError"></small>
+<input type="number" id="age" name="age" min="16" required>
+
+
+
+
+
+
+<label for="phoneno">Phone Number: </label>
+<small id="phoneError"></small>
+<input type="tel" id="phoneno" name="phoneno" required>
+
+
+
+
+<label for="topics">Workshop Topics: </label>
+<small id="topicError"></small>
+<select name="topics" id="topics" required>
+    <option value="">Select a workshop</option>
+    <option value="AI">AI</option>
+    <option value="Web-Developer">Web Development</option>
+    <option value="UX/UI-Designer">UX/UI Design</option>
+</select>
+
+<br>
+
+<label>Attendance Mode:</label><br>
+<label for="online">Online</label>
+<input type="radio" name="attendance" id="online" value="online" required>
+<label for="campus">On-campus</label>
+<input type="radio" name="attendance" id="campus" value="campus">
+<br>
+<small id="attendanceError"></small>
+
+
+
+
+
+
+<br>
+<label for="workshopdate">Workshop Date: </label>
+<input type="date" id="workshopdate" name="workshopdate" required>
+<small id="dateError"></small>
+
+
+
+
+<button type="submit"> Register Now</button>
+    </form>
+
+    <script src="055-RuqiaRasooli.js"></script>
+</body>
+</html>
